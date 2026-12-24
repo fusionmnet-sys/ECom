@@ -1,0 +1,17 @@
+// Animated vertical teasers, drawn frame by frame. Usage: node tools/make-videos.js  (needs ffmpeg)
+const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs'),p=require('path');
+const art=fs.readFileSync(p.join(__dirname,'../site/art.js'),'utf8'),out=p.join(__dirname,'../launch/videos');fs.mkdirSync(out,{recursive:true});
+const FPS=30,V={'1-second-zipper':8,'2-pack-the-suitcase':9,'3-space-not-weight':8};
+const page=()=>{
+ const A=window.TuckArt,E=x=>x<0?0:x>1?1:x<.5?4*x**3:1-(-2*x+2)**3/2,at=(t,a,d)=>E((t-a)/d),q=s=>document.querySelector(s);
+ const show=(bg,fg,text,art,sub='')=>{document.body.style.background=bg;document.body.style.color=fg;q('h1').textContent=text.replace(/-/g,'\u2011');q('#art').innerHTML=art;q('p').textContent=sub};
+ const cube=k=>`<svg viewBox="20 25 500 260">${A.side(k)}</svg>`,end=()=>show('#ffc531','#15193a','Pack the week. Keep the carry-on.',A.suitcase(A.packed.map(c=>A.top(...c)).join('')),'Tuckset packing cubes. Coming soon.');
+ window.draw={
+ '1-second-zipper':t=>{if(t>=5.6)return end();const k=at(t,1.7,2.3);show('#2447d8','#fff',t<1.5?'Wait for the second zipper':t<4.1?'Here it goes':'There it is',cube(k))},
+ '2-pack-the-suitcase':t=>{if(t>=6.7)return end();const n=A.packed.map((c,i)=>{const e=at(t,.9+i*.75,.6);return e<=0?'':`<g transform="translate(0 ${-620*(1-e)})">${A.top(...c)}</g>`}).join('');const i=Math.min(6,Math.max(0,Math.floor((t-1.35)/.75)+1));show('#ffc531','#15193a',i<1?'One carry-on. Six cubes.':i<6?['Pants','Sweaters','Shirts','Dresses','Socks'][i-1]:'And chargers',A.suitcase(n))},
+ '3-space-not-weight':t=>{if(t>=5.8)return end();const k=.5-.5*Math.cos(Math.min(1,Math.max(0,(t-.6)/2.2))*Math.PI);if(t<3)return show('#e9eefc','#15193a','Packing cubes save space',cube(k));
+  show('#e9eefc','#15193a','They do not save weight',`<svg viewBox="20 25 500 400">${A.side(1)}<rect x="60" y="262" width="420" height="34" rx="12" fill="#15193a"/><path d="M90 296H450L480 400H60Z" fill="#2b3163"/><rect x="180" y="318" width="180" height="58" rx="10" fill="#d9f0d2"/><text x="270" y="360" text-anchor="middle" font-family="Inter" font-size="34" font-weight="700" fill="#15193a">same</text></svg>`,'Your airline still has a scale.')}}};
+(async()=>{const b=await chromium.launch();for(const [n,s] of Object.entries(V)){if(process.argv[2]&&!n.startsWith(process.argv[2]))continue;const g=await b.newPage({viewport:{width:1080,height:1920}});
+await g.setContent(`<style>*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;font-family:"Inter Display",Inter;padding:250px 80px 0;overflow:hidden}h1{margin:0;height:380px;font-size:112px;line-height:1.04;font-weight:800;text-wrap:balance}#art{height:850px;display:flex;align-items:center}svg{width:100%;display:block}p{margin:0;font-size:46px;font-weight:600}</style><h1></h1><div id="art"></div><p></p><script>${art}</script>`);
+await g.evaluate(page);const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r',FPS,'-i','-','-f','lavfi','-i','anullsrc=r=44100:cl=stereo','-shortest','-c:v','libx264','-pix_fmt','yuv420p','-crf','20','-c:a','aac','-movflags','+faststart',p.join(out,n+'.mp4')],{stdio:['pipe','inherit','inherit']});
+for(let i=0;i<s*FPS;i++){await g.evaluate(([n,t])=>window.draw[n](t),[n,i/FPS]);ff.stdin.write(await g.screenshot({type:'jpeg',quality:92}))}ff.stdin.end();await new Promise((r,j)=>ff.on('close',c=>c?j(Error('ffmpeg '+c)):r()));await g.close();console.log(n)}await b.close()})()
