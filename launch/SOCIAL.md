@@ -20,6 +20,12 @@ Finished vertical videos in `launch/videos/`. They are drawings and end with "Co
 | `1-second-zipper.mp4` | Most cubes stop at the first zipper. Coming soon. #packingtips #carryononly |
 | `2-pack-the-suitcase.mp4` | What goes in your first cube? #packwithme #travelhacks |
 | `3-space-not-weight.mp4` | The truth about packing cubes. #travelhacks #packingcubes |
+| `4-bigger-suitcase.mp4` | You do not need a bigger bag. #carryononly #packingtips |
+| `5-overfilled.mp4` | The mistake that breaks packing cube zippers. #packingcubes #travelhacks |
+| `6-two-people.mp4` | Tag the person who steals your suitcase space. #couplestravel #packwithme |
+| `7-roll-or-fold.mp4` | Roll or fold? Settle it in the comments. #packingtips #travelhacks |
+
+Post one a day in this order: 1, 7, 5, 2, 6, 4, 3. That gives you a week of posts while samples ship.
 
 Then follow `CALENDAR.md` with the real product. Expect real footage to do better than drawings.
 
@@ -78,7 +84,7 @@ Worth adding after Wix and Amazon work. Guides report a 6% fee for US sellers, w
 
 ## Faster start
 1. Order samples today. Everything else waits on them.
-2. Claim the handles today and post the three videos.
+2. Claim the handles today and post the first video.
 3. In Wix, add a "Tell me when it opens" email form. It shows demand before you buy stock.
 4. When the sample lands, film a week of videos in one afternoon.
 

@@ -10,7 +10,7 @@ A one-product store selling compression packing cubes.
 - `launch/MARKETING.md` videos, posts, ads and emails.
 - `launch/CALENDAR.md` 14 days of video ideas.
 - `launch/SOCIAL.md` Instagram and TikTok pages, opening lines, creators.
-- `launch/videos/` three finished vertical teasers.
+- `launch/videos/` seven finished vertical teasers.
 - `launch/profit-calculator.xlsx` profit per order. Change the yellow cells.
 - `tools/` rebuilds the images and the single-file copy of the store.
 
