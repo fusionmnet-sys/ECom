@@ -16,3 +16,4 @@ A one-product store selling compression packing cubes.
 
 The store is not selling yet. Buy buttons say "Opening soon" until checkout links are added.
 - `site-premium/` a second draft store at $89, with numbers in `launch/PREMIUM.md`. Bundle it with `node tools/bundle.js OUT.html site-premium`.
+- `site-duskfold/` a draft store for a second product, a $72 silk sleep bonnet. Numbers and tests in `launch/DUSKFOLD.md`.
