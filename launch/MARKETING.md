@@ -32,7 +32,7 @@ Name: Tuckset packing cubes
 ## Paid ads, only after a video sells for free
 - One campaign for purchases, United States, broad audience, best two videos.
 - $15 a day for four days, so $60 is the most at risk.
-- Stop if there is no sale by $45, or if a sale costs more than $14 for one set or $29 for two.
+- Stop if there is no sale by $45, or if a sale costs more than $11 for one set or $22 for two.
 
 Ad text:
 

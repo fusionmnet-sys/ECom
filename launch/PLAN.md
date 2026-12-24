@@ -6,7 +6,7 @@ Compression packing cubes, sold as a set of six.
 | Test | Finding (searched December 24, 2026) |
 |---|---|
 | People buy it | One Amazon results page showed 30K+ bought in the past month for the top BAGAIL set. Other snapshots showed 8K+ and 10K+. |
-| Cheap to make | Six-piece sets on Alibaba ran from about $2 to $7. Minimum orders ran from 100 to 2,000 sets. |
+| Cheap to make | Six-piece sets on Alibaba ran from about $2 to $7. The cheapest prices need 1,000 sets or more. Small orders cost about $7 to $8. |
 | Easy to ship | Light, soft, no battery, nothing to break. |
 | Easy to film | The second zipper gives a clear before and after. |
 
@@ -16,25 +16,25 @@ Products that failed:
 - **Most $10 to $20 gadgets.** Shipping alone takes most of the price.
 
 ## The numbers
-Estimates from `profit-calculator.xlsx`:
+Estimates from `profit-calculator.xlsx`, using $7.50 a set from the factory. That is what suppliers with small minimums charge:
 
 | | One set, $39 | Two sets, $69 |
 |---|---|---|
-| Goods landed in the US | $10.43 | $20.86 |
-| Amazon fulfillment | $11.35 | $14.49 (guess) |
+| Goods landed in the US | $13.53 | $27.07 |
+| Amazon fulfillment | $11.35 | $14.88 |
 | Card fees and returns | $2.60 | $4.37 |
-| **Left before ads** | **$14.61** | **$29.28** |
+| **Left before ads** | **$11.51** | **$22.68** |
 
 **Ads are the main risk.** Published averages for one sale from Facebook and Instagram ads range from about $17 to $57. At those costs a single set loses money. So start with free videos, push the two-set offer, and pay for ads only after a video sells without them.
 
-Amazon also sells well-known sets for under $30. Tuckset has to win on its videos and presentation, not on price.
+**Price is the second risk.** Trackers showed a BAGAIL six-piece compression set at $23.74 and a Veken set at $26.99 on Amazon in late 2026. Tuckset at $39 has to win on its videos, its presentation and the two-set offer. If early viewers keep saying they can get it cheaper, stop before buying stock.
 
 ## Steps
-1. **Order samples, about $30 to $80.** Message three Alibaba suppliers with the text below. Compare zippers, stitching and smell.
+1. **Order samples, about $30 to $80.** Message the suppliers in `SUPPLIERS.md` with the text below. Compare zippers, stitching and smell.
 2. **Film the sample.** Shot list is in `MARKETING.md`. Replace the drawings on the site with real photos before taking any order.
 3. **Open Wix and pick the first plan that takes payments** (Core, about $29 to $36 a month). Use `WIX.md`.
 4. **Open an Amazon Professional seller account** (about $40 a month). Amazon checks your ID.
-5. **Order 100 sets, about $1,050** plus a customs broker. Do this only if the sample is good and the videos get attention.
+5. **Order 100 sets, about $1,350** plus a customs broker. Do this only if the sample is good and the videos get attention.
 6. **Send the stock to Amazon.** Then install Wix's Multi-Channel Fulfillment app, connect the Amazon account and match the SKUs. Wix says to finish setup only after stock has arrived.
 7. **Place a test order to yourself**, then open the store.
 

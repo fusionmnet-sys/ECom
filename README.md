@@ -5,7 +5,10 @@ A one-product store selling compression packing cubes.
 - `site/` the storefront. Prices and checkout links are in `site/config.js`.
 - `launch/PLAN.md` what to do, in order.
 - `launch/WIX.md` text and settings to enter in Wix.
+- `launch/SUPPLIERS.md` who to contact, with prices and minimums.
+- `launch/AMAZON.md` Amazon listing draft.
 - `launch/MARKETING.md` videos, posts, ads and emails.
+- `launch/CALENDAR.md` 14 days of video ideas.
 - `launch/profit-calculator.xlsx` profit per order. Change the yellow cells.
 - `tools/` rebuilds the images and the single-file copy of the store.
 
