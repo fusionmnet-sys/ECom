@@ -29,6 +29,21 @@ Estimates from `profit-calculator.xlsx`, using $7.50 a set from the factory. Tha
 
 **Price is the second risk.** Trackers showed a BAGAIL six-piece compression set at $23.74 and a Veken set at $26.99 on Amazon in late 2026. Tuckset at $39 has to win on its videos, its presentation and the two-set offer. If early viewers keep saying they can get it cheaper, stop before buying stock.
 
+## Price and quality
+From the "Compare suppliers" sheet. These are estimates before ads.
+
+| Option | Factory price | Sells for | Left from one | Left from two sets |
+|---|---|---|---|---|
+| Small first batch | $7.50 | $39 / $69 | $11.51 | $22.68 |
+| **Better build** | $9.50 target | $45 / $79 | **$14.06** | **$25.89** |
+| Ripstop, 500 sets | $5.50 | $39 / $69 | $14.61 | $28.88 |
+| Matching Amazon's cheapest | $5.50 | $23.74 / $44 | $0.25 | $5.36 |
+
+- **Do not match $24.** Shipping one order costs about $11, so a price war through your own store earns nothing even with the cheapest good supplier.
+- **Sit between cheap and premium.** Review sites list Calpak at about $49 to $58, Beis at $68 for four and Eagle Creek at about $50 to $59. A proven better set at $45 is under those.
+- **Order small first, then 500.** The lower factory price at 500 sets is where margin grows, but it takes about $5,000.
+- Keep $39 on the site until a sample passes the tests in `SUPPLIERS.md`. Then move to $45 and $79.
+
 ## Steps
 1. **Order samples, about $30 to $80.** Message the suppliers in `SUPPLIERS.md` with the text below. Compare zippers, stitching and smell.
 2. **Film the sample.** Shot list is in `MARKETING.md`. Replace the drawings on the site with real photos before taking any order.
@@ -44,7 +59,7 @@ Do not take money before stock is in the warehouse.
 A dropship supplier with US stock, such as CJdropshipping or Spocket, avoids buying 100 sets. Profit is usually lower and quality is harder to control. Buy one sample from the exact listing first, and change the delivery promise to match.
 
 ## Message to suppliers
-> Hello. I want to buy compression packing cubes for a US brand. Please quote a 6-piece set: 2 large, 2 medium, 2 small. Nylon or polyester ripstop, mesh top, double-stitched seams, smooth two-way main zipper and a second compression zipper.
+> Hello. I want to buy compression packing cubes for a US brand. Please quote a 6-piece set: 2 large, 2 medium, 2 small. Nylon or polyester ripstop, mesh top, double-stitched seams, smooth two-way main zipper and a second compression zipper. Please quote two versions: your standard zipper, and YKK with a fabric guard, metal pulls and bound inside seams.
 >
 > Please send:
 > 1. Price for 100, 300 and 500 sets

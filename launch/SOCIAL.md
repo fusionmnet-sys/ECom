@@ -25,7 +25,18 @@ Finished vertical videos in `launch/videos/`. They are drawings and end with "Co
 | `6-two-people.mp4` | Tag the person who steals your suitcase space. #couplestravel #packwithme |
 | `7-roll-or-fold.mp4` | Roll or fold? Settle it in the comments. #packingtips #travelhacks |
 
-Post one a day in this order: 1, 7, 5, 2, 6, 4, 3. That gives you a week of posts while samples ship.
+### Character cartoons
+Nina overpacks. Dre has the cubes. In the airport story they swap. Keep using the same two so people recognize them.
+
+| Video | Caption |
+|---|---|
+| `8-sit-on-it.mp4` | Tell me you overpack without telling me. #travelhumor #packingtips |
+| `9-airport.mp4` | There are two kinds of people at the airport. Which one are you? #airportlife #carryononly |
+| `10-pack-with-me.mp4` | Pack with me, cartoon edition. #packwithme #packingcubes |
+
+Story ideas for later: mom packs for the whole family; the souvenir that will not fit; the hotel drawer trick; dirty laundry on the way home; Dre packs in five minutes and Nina takes two days.
+
+**Posting order, one a day:** 8, 7, 1, 9, 5, 10, 2, 6, 4, 3. That covers ten days while samples ship.
 
 Then follow `CALENDAR.md` with the real product. Expect real footage to do better than drawings.
 
