@@ -15,3 +15,4 @@ A one-product store selling compression packing cubes.
 - `tools/` rebuilds the images and the single-file copy of the store.
 
 The store is not selling yet. Buy buttons say "Opening soon" until checkout links are added.
+- `site-premium/` a second draft store at $89, with numbers in `launch/PREMIUM.md`. Bundle it with `node tools/bundle.js OUT.html site-premium`.
