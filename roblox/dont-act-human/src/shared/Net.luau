@@ -5,8 +5,13 @@ local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 
-export type RemoteName = "MeetingState" | "CastVote" | "SayLine" | "Ready"
-local NAMES: { RemoteName } = { "MeetingState", "CastVote", "SayLine", "Ready" }
+export type RemoteName =
+	"MeetingState" | "RoundState" | "Effect" -- from the server
+	| "Ready" | "CastVote" | "SayLine" | "Breathe" | "Pose" | "Kill" | "LightsOut" -- from players
+local NAMES: { RemoteName } = {
+	"MeetingState", "RoundState", "Effect",
+	"Ready", "CastVote", "SayLine", "Breathe", "Pose", "Kill", "LightsOut",
+}
 
 local Net = {}
 local folder: Folder

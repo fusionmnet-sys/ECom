@@ -4,11 +4,22 @@
     "$className": "DataModel",
     "ReplicatedStorage": { "Shared": { "$path": "src/shared" } },
     "ServerScriptService": { "Server": { "$path": "src/server" } },
-    "StarterPlayer": { "StarterPlayerScripts": { "Client": { "$path": "src/client" } } },
+    "StarterPlayer": {
+      "$properties": {
+        "CameraMode": "LockFirstPerson", "CharacterUseJumpPower": false, "CharacterJumpHeight": 0,
+        "CharacterWalkSpeed": 8.8, "EnableMouseLockOption": false, "LoadCharacterAppearance": true, "GameSettingsAvatar": "R15"
+      },
+      "StarterPlayerScripts": { "Client": { "$path": "src/client" } }
+    },
+    "Players": { "$properties": { "RespawnTime": 1 } },
+    "Workspace": {
+      "$properties": { "StreamingEnabled": true, "StreamingMinRadius": 64, "StreamingTargetRadius": 176, "FallenPartsDestroyHeight": -100 },
+      "Factory": { "$path": "assets/Factory.rbxm" }
+    },
     "Lighting": {
       "$properties": {
-        "Ambient": [0.1, 0.1, 0.11], "OutdoorAmbient": [0.05, 0.05, 0.06],
-        "Brightness": 0, "ClockTime": 0, "FogColor": [0, 0, 0], "FogEnd": 120, "GlobalShadows": true
+        "Ambient": [0.085, 0.085, 0.095], "OutdoorAmbient": [0.05, 0.05, 0.06], "LightingStyle": "Realistic", "PrioritizeLightingQuality": true,
+        "Brightness": 0, "ClockTime": 0, "FogColor": [0, 0, 0], "FogEnd": 120, "GlobalShadows": true, "EnvironmentDiffuseScale": 0, "EnvironmentSpecularScale": 0.15
       }
     }
   }

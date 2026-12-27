@@ -2,7 +2,7 @@
 -- The dead can read the chat, but the living cannot read what the dead write.
 local Players = game:GetService("Players")
 local TextChatService = game:GetService("TextChatService")
-local Meeting = require(script.Parent.Meeting)
+local Round = require(script.Parent.Round)
 
 local GhostChat = {}
 
@@ -19,7 +19,7 @@ function GhostChat.start()
 		if not from or not to then
 			return true
 		end
-		return Meeting.living(from) or not Meeting.living(to)
+		return Round.living(from) or not Round.living(to)
 	end
 end
 

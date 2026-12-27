@@ -1,7 +1,7 @@
 --!strict
 -- The one server script. First every system is set up, then every system is started.
 local systems: { any } = {}
-for _, name in { "Room", "Meeting", "GhostChat", "TestRound" } do
+for _, name in { "Factory", "Bodies", "Round", "GhostChat" } do
 	table.insert(systems, require(script.Systems[name]) :: any)
 end
 for _, system in systems do

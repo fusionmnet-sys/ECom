@@ -19,6 +19,7 @@ local SPOKEN: { [string]: string } = {
 	kill = "I saw %s change. It had claws.",
 	sus = "Something is wrong with %s.",
 	ok = "%s is human. I am sure.",
+	none = "I did not see anything.",
 }
 
 function Lines.valid(key: string): boolean
@@ -27,8 +28,9 @@ end
 
 function Lines.spoken(key: string, name: string): string
 	-- a name may hold a % sign, so it is joined in, not used as a pattern
-	local before, after = string.match(SPOKEN[key] or "", "^(.-)%%s(.*)$")
-	return (before or "") .. name .. (after or "")
+	local words = SPOKEN[key] or ""
+	local before, after = string.match(words, "^(.-)%%s(.*)$")
+	return if before and after then before .. name .. after else words
 end
 
 return Lines

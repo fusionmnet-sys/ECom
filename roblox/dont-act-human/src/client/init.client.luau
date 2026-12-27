@@ -3,5 +3,9 @@
 if not game:IsLoaded() then
 	game.Loaded:Wait()
 end
-local MeetingUI = require(script.Controllers.MeetingUI)
-MeetingUI.start()
+local State = require(script.State)
+for _, name in { "Lights", "Figures", "View", "HuntUI", "MeetingUI", "Speaker" } do
+	local controller = require(script.Controllers[name]) :: any
+	task.spawn(controller.start)
+end
+State.start()

@@ -8,13 +8,11 @@ local Config = require(Shared.Config)
 local Net = require(Shared.Net)
 local Types = require(Shared.Types)
 local Lines = require(Shared.Util.Lines)
+local Ui = require(script.Parent.Parent.Ui)
 
-local BONE, DIM = Color3.fromHex("#e6dfcd"), Color3.fromHex("#a39c89")
-local RUST, PANEL, LINE = Color3.fromHex("#d1532c"), Color3.fromHex("#0b0d0e"), Color3.fromHex("#3a3a35")
-local CARD, OK = Color3.fromHex("#1b1e1f"), Color3.fromHex("#7fd6a6")
-local HEAD, BODY = Enum.Font.Oswald, Enum.Font.GothamMedium
-local OPEN = TweenInfo.new(.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
-local PRESS = TweenInfo.new(.1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+local BONE, DIM, RUST, PANEL, LINE, CARD, OK = Ui.BONE, Ui.DIM, Ui.RUST, Ui.PANEL, Ui.LINE, Ui.CARD, Ui.OK
+local HEAD = Ui.HEAD
+local make, label, round, button = Ui.make, Ui.label, Ui.round, Ui.button
 
 local MeetingUI = {}
 local view: Types.MeetingView? = nil
@@ -36,50 +34,6 @@ local verdict: Frame
 local verdictTitle: TextLabel
 local verdictText: TextLabel
 local cards: { Card } = {}
-
-local function make(class: string, props: { [string]: any }, parent: Instance?): any
-	local thing = Instance.new(class) :: any
-	for key, value in props do
-		thing[key] = value
-	end
-	thing.Parent = parent
-	return thing
-end
-
-local function label(props: { [string]: any }, parent: Instance): TextLabel
-	local text = make("TextLabel", {
-		BackgroundTransparency = 1, Font = BODY, TextSize = 15, TextColor3 = BONE,
-		TextXAlignment = Enum.TextXAlignment.Left, TextYAlignment = Enum.TextYAlignment.Center,
-	}, nil)
-	for key, value in props do
-		text[key] = value
-	end
-	text.Parent = parent
-	return text
-end
-
-local function round(parent: Instance, pixels: number)
-	make("UICorner", { CornerRadius = UDim.new(0, pixels) }, parent)
-end
-
-local function button(props: { [string]: any }, parent: Instance, pressed: () -> ()): TextButton
-	local b = make("TextButton", {
-		AutoButtonColor = true, BackgroundColor3 = CARD, BorderSizePixel = 0,
-		Font = BODY, TextSize = 14, TextColor3 = BONE, TextTruncate = Enum.TextTruncate.AtEnd,
-	}, nil)
-	for key, value in props do
-		b[key] = value
-	end
-	b.Parent = parent
-	round(b, 4)
-	local scale = make("UIScale", { Scale = 1 }, b)
-	b.Activated:Connect(function()
-		scale.Scale = .94
-		TweenService:Create(scale, PRESS, { Scale = 1 }):Play()
-		pressed()
-	end)
-	return b
-end
 
 local function nameOf(seat: number): string
 	local v = view
@@ -165,7 +119,7 @@ local function draw()
 		if v.phase == "vote" then
 			picked, sentVote, shownLine = 0, false, -1
 			slide.Scale = .92
-			TweenService:Create(slide, OPEN, { Scale = 1 }):Play()
+			TweenService:Create(slide, Ui.OPEN, { Scale = 1 }):Play()
 		end
 		lastPhase = v.phase
 	end
@@ -204,6 +158,7 @@ local function build()
 	gui = make("ScreenGui", { Name = "Meeting", ResetOnSpawn = false, IgnoreGuiInset = false, DisplayOrder = 10, ZIndexBehavior = Enum.ZIndexBehavior.Sibling }, nil)
 	panel = make("Frame", { Name = "Panel", BackgroundColor3 = PANEL, BackgroundTransparency = .06, BorderSizePixel = 0, Visible = false }, gui)
 	slide = make("UIScale", { Scale = 1 }, panel)
+	make("TextButton", { Name = "FreeMouse", Modal = true, Text = "", BackgroundTransparency = 1, Size = UDim2.new() }, panel) -- in first person the mouse is locked until a button like this shows
 	make("UIStroke", { Color = LINE, Thickness = 1 }, panel)
 	round(panel, 6)
 	make("UIPadding", { PaddingTop = UDim.new(0, 10), PaddingBottom = UDim.new(0, 12), PaddingLeft = UDim.new(0, 14), PaddingRight = UDim.new(0, 14) }, panel)
@@ -286,7 +241,6 @@ function MeetingUI.start()
 		view = state
 		draw()
 	end)
-	Net.ask("Ready") -- ask once for how things stand now
 	while true do
 		task.wait(.2)
 		local v = view

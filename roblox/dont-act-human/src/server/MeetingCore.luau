@@ -1,6 +1,6 @@
 --!strict
 -- The rules of a meeting, with nothing from Roblox in them, so they can be tested on their own.
--- Systems/Meeting.luau connects these rules to real players.
+-- RoundCore.luau runs meetings as part of a round.
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Config = require(Shared.Config)
@@ -109,7 +109,10 @@ function MeetingCore.vote(self: Core, by: number, target: number): boolean
 end
 
 function MeetingCore.say(self: Core, now: number, by: number, key: string, target: number): boolean
-	if self.phase ~= "vote" or not self:living(by) or not self:living(target) or by == target or not Lines.valid(key) then
+	if self.phase ~= "vote" or not self:living(by) or not self:living(target) or not Lines.valid(key) then
+		return false
+	end
+	if by == target and key ~= "none" then
 		return false
 	end
 	local seat = self.seats[by]
