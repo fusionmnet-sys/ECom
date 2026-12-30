@@ -33,10 +33,13 @@ Nina overpacks. Dre has the cubes. In the airport story they swap. Keep using th
 | `8-sit-on-it.mp4` | Tell me you overpack without telling me. #travelhumor #packingtips |
 | `9-airport.mp4` | There are two kinds of people at the airport. Which one are you? #airportlife #carryononly |
 | `10-pack-with-me.mp4` | Pack with me, cartoon edition. #packwithme #packingcubes |
+| `11-bag-fee.mp4` | What would you spend $90 on? Wrong answers only. #travelhacks #carryononly |
+
+`11-bag-fee.mp4` shows no cubes, so the final design cannot make it out of date. The fee in it is $45 to $50 for a first checked bag on Delta, Southwest, United and American in 2026. Check it again before posting: [PIRG list](https://pirg.org/newmexico/edfund/resources/checking-bags-on-a-flight-how-much-does-my-airline-charge/), [AFAR](https://www.afar.com/magazine/united-and-jetblue-airlines-to-raise-baggage-fees), [AARP](https://www.aarp.org/travel/travel-tips/guide-to-baggage-fees/).
 
 Story ideas for later: mom packs for the whole family; the souvenir that will not fit; the hotel drawer trick; dirty laundry on the way home; Dre packs in five minutes and Nina takes two days.
 
-**Posting order, one a day:** 8, 7, 1, 9, 5, 10, 2, 6, 4, 3. That covers ten days while samples ship.
+**Posting order, one a day:** 8, 7, 11, 1, 9, 5, 10, 2, 6, 4, 3. That covers eleven days while samples ship.
 
 Then follow `CALENDAR.md` with the real product. Expect real footage to do better than drawings.
 

@@ -20,7 +20,7 @@ Every report adds one to three new ideas. The owner taps yes or no on the privat
 - Cubes sized to sit side by side in a carry-on, with no wasted strip.
 - Stiff guard beside the squeeze zipper, so fabric does not catch.
 - Two pre-launch rounds, see `PRELAUNCH.md`.
-- Cartoons 11 to 13: "Your side, my side", "$45 each way", "The sniff test". Drawn after the design arrives.
+- Cartoon 11, "The bag fee", is done (`videos/11-bag-fee.mp4`). Next, once the design arrives: "Your side, my side" and "The sniff test".
 - Fit checker and packing planner on the store. Built after the design arrives.
 
 ## Later, only if the first product sells
