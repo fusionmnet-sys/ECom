@@ -6,6 +6,7 @@ Every report adds one to three new ideas. The owner taps yes or no on the privat
 | Idea | Why it could work | What it takes |
 |---|---|---|
 | **Film the drawing.** Hands only, 30 seconds, while the first design is drawn | Real footage from day one, before any product exists. Starts a "making my first product" series | A phone and ten minutes |
+| **Buy one ordinary compression set now and practice filming** | Shows what films well before the samples come, and what has to be beaten. Never shown as Tuckset | About $25 |
 | **Let followers settle one choice.** Two colorways, one poll | People who voted want to see how it turned out | Two saved looks from the design studio |
 | **Bag fee jar.** Put the bag fee in a jar every time a trip fits in a carry-on | Shows the money saved without a product shot | A jar, some cash, one packed bag |
 | **Swap tags.** Clean and Worn today, then "Mine" and "Yours", "Beach" and "City", kids' names | Cheap extra, a reason to come back, easy to film | A tag slot in the design, printed tags |
