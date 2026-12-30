@@ -75,5 +75,5 @@ A dropship supplier with US stock, such as CJdropshipping or Spocket, avoids buy
 - **Name.** A web search found no "Tuckset" brand. That is not a trademark search. Look it up free at uspto.gov.
 - **Import duty.** Third-party sites put Chinese nylon travel bags at about 55%. Confirm with a customs broker.
 - **Patents.** A web search found no packing cube lawsuit. That does not prove there is no patent.
-- **Sales tax.** Register with the Michigan Treasury before selling to Michigan customers.
+- **Sales tax.** Register with your state's tax office before selling to customers in your state.
 - **Address.** Use a PO box or mailbox service for returns and marketing emails, not a home address.

@@ -1,6 +1,6 @@
 # Suppliers to contact
 
-From Alibaba search results on December 24, 2026. Nobody has been contacted. Prices and minimums are listing snapshots, so confirm them.
+From Alibaba search results on December 24, 2026. First emails went out in late December. Replies are tracked on a private page, not here. Prices and minimums are listing snapshots, so confirm them.
 
 **The plan: win on quality, not on the lowest price.** See `PLAN.md` for the numbers.
 
