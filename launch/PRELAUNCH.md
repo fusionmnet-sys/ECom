@@ -1,5 +1,7 @@
 # Two pre-launches, then normal sales
 
+**New advice:** the store team now recommends Kickstarter for pre-launch 1 (`RISKS.md`). The owner decides once a sample passes. This page is the plan for selling from our own store.
+
 Sell part of shipment 1 and part of shipment 2 before they land. The money helps pay for the next shipment. After that, sell only what is in stock.
 
 Figures come from `node tools/year-plan.js`. They are a best case at a $14 factory price that no supplier has confirmed.
@@ -63,8 +65,7 @@ In `site-premium/config.js`, fill in `shipBy` and both `preorderUrl` links. The 
 ## Timeline for each round
 | When | Do |
 |---|---|
-| 3 weeks before | Post the pack-with-me and second-zipper videos. Point to an email list |
-| 1 week before | Send sets to 10 to 15 influencers. Each says it was a gift or paid |
+| 3 weeks before | Post the pack-with-me and second-zipper videos. Point to an email list. Creators get their sets now, so they have time to film (`CREATORS.md`) |
 | Day 1 | Email the list first, then post |
 | Days 2 to 13 | One video a day. Answer every comment |
 | Day 14, or sold out | Close. Order the next shipment |

@@ -10,7 +10,7 @@ Vertical, by a window, phone on a stand. Show the result in the first two second
 5. **What not to do.** Overfill one and show the zipper struggle, then fix it.
 6. **Two people, one suitcase.** One color each. Points to the two-set offer.
 
-Post one a day on Instagram, TikTok and YouTube Shorts for 14 days. Remake the best one five ways.
+How often to post is in `CONTENT.md`. Remake the best one five ways.
 
 ## Captions
 - Zip once to close. Zip again to flatten.
@@ -30,9 +30,7 @@ Name: Tuckset packing cubes
 `launch/images/` has three posts to fill the page before you have photos. They are drawings, so do not present them as product photos.
 
 ## Paid ads, only after a video sells for free
-- One campaign for purchases, United States, broad audience, best two videos.
-- $15 a day for four days, so $60 is the most at risk.
-- Stop if there is no sale by $45, or if a sale costs more than $11 for one set or $22 for two.
+Budget and stop rules are in `CONTENT.md`: $50 first, then $100 once people can order. That replaces the $60 test that stood here.
 
 Ad text:
 

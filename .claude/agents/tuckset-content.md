@@ -14,6 +14,7 @@ What good looks like
 
 Creators
 - Name only people and pages you found in a source, with the link. Give follower numbers only if a source states them, with the date. Never guess.
+- The repository is public. Give names, handles and links to the manager for the private HQ page. `CREATORS.md` holds only the how-to.
 - Public business contact routes only. Do not write down private emails, phone numbers or home cities.
 - Small creators who already pack and travel beat big names. Pay, gifts and discounts must be disclosed in the post (FTC).
 

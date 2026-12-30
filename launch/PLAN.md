@@ -1,5 +1,7 @@
 # Launch plan
 
+This was the first plan, for the $39 store. What to do now is in `TEAM.md` (by week), `STORE.md` (accounts and papers, in order) and `RISKS.md` (paying for stock).
+
 ## Why this product
 Compression packing cubes, sold as a set of six.
 

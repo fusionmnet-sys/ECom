@@ -1,5 +1,7 @@
 # Wix setup
 
+The store team now leans to Shopify, and neither is needed before there are real photos (`STORE.md`). This page is for the first $39 store, if you choose Wix.
+
 ## Product
 | Field | Enter |
 |---|---|

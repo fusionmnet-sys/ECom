@@ -1,12 +1,12 @@
 # Tuckset team and two-month plan
 
-December 30, 2026 to February 28, 2027. The manager runs once a day in the evening, Detroit time, gives the teams their jobs, checks the work and reports.
+December 30, 2026 to February 28, 2027. The manager runs once a day in the evening, gives the teams their jobs, checks the work and reports.
 
 ## Who does what
 | Team | Job | Brief | Keeps up to date |
 |---|---|---|---|
 | Manager (the main chat) | Plans the day, checks every team's work, reminds the owner, reports | this file | this file, `IDEAS.md`, the private Tuckset HQ page |
-| Content | Ideas, scripts, animated videos, creators, posting plan, ad tests | `.claude/agents/tuckset-content.md` | `CONTENT.md`, `CREATORS.md`, `videos/` |
+| Content | Ideas, scripts, animated videos, creators, posting plan, ad tests | `.claude/agents/tuckset-content.md` | `CONTENT.md`, `CREATORS.md`, `videos/`, private creator list on the HQ page |
 | Suppliers | Finds and checks makers, quotes, samples, papers, email drafts | `.claude/agents/tuckset-suppliers.md` | `ORDERING.md`, private supplier list on the HQ page |
 | Store | Website, Amazon, waitlist, trademark, tax, insurance | `.claude/agents/tuckset-store.md` | `STORE.md`, `site-premium/` |
 
@@ -21,7 +21,7 @@ December 30, 2026 to February 28, 2027. The manager runs once a day in the eveni
 - **This repository**: plans, guides, both draft stores, video tools.
 
 ## Rules
-- This repository is public. No personal details, supplier letters, quotes or price limits in it. Those go on the private HQ page.
+- This repository is public. No personal details (city and time zone included), supplier letters, quotes, price limits or names of creators in it. Those go on the private HQ page.
 - No invented reviews, sales, followers, specs or test results. Sizes and materials are targets until a sample is measured.
 - `site/` stays as it is. The draft notice on `site-premium/` stays on.
 - Commit and push to `claude/sleepy-rubin-wvqnwk` only. No pull request unless the owner asks.
@@ -32,7 +32,7 @@ December 30, 2026 to February 28, 2027. The manager runs once a day in the eveni
 |---|---|---|---|---|
 | 1. Dec 30 to Jan 5 | **Send the design** (drawing or saved color picks) | What to post and why, first creator list, 10 ideas that need no product | Short replies to makers who answered: New Year dates, real videos, papers | What must be set up, cost and order of steps |
 | 2. Jan 6 to 12 | Approve the spec, open Instagram and TikTok, send the spec | Profile kit in the final colors, first 10 posts ready | Spec from the owner's design, quotes side by side | Name check: domain, trademark, handles |
-| 3. Jan 13 to 19 | Pick two makers, pay for samples | Start posting daily, drafts to the first 10 creators | Sample orders placed before the break | Waitlist page |
+| 3. Jan 13 to 19 | Pick two makers, pay for samples | Start posting, four a week (`CONTENT.md`). Follow the first seven creators and ask them one question | Sample orders placed before the break | Waitlist page |
 | 4. Jan 20 to 26 | Film with a phone and a suitcase | Test five opening lines against each other | Makers start closing for New Year | Store in the owner's design |
 | 5. Jan 27 to Feb 2 | Pick favorites | Keep what works, second creator round | Broker, inspection and freight quotes | Pre-launch choice: own store or Kickstarter |
 | 6. Feb 3 to 9 | Rest week | New Year is February 6. Keep posting | Quiet. Order terms and sample test sheet ready | Amazon listing in the final design |
@@ -50,3 +50,5 @@ December 30, 2026 to February 28, 2027. The manager runs once a day in the eveni
 ## Log
 - Dec 29, evening: program set up. Three teams briefed and working. Starting-point spec, quote sheet and label art ready, held until the owner's design arrives.
 - Dec 29, evening: design studio, blank drawing sheet and HQ page ready. Six supplier replies saved as drafts. Idea list started in `IDEAS.md`.
+- Dec 29, night: all three teams reported. 18 makers checked, 24 creators found, `CONTENT.md`, `CREATORS.md`, `ORDERING.md`, `STORE.md` and `RISKS.md` written. Cartoons 12 and 13 made, sound on all 13 videos. Supplier replies sharpened with the note test. Nothing sent, nothing spent.
+- Decided: post 12, 7, 13 and 11 first, hold the other nine until the design. Names of creators stay private. Still the owner's to decide: Kickstarter or our own store (after a sample passes), Shopify or Wix (when there are real photos).
