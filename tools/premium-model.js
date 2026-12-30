@@ -1,5 +1,5 @@
 // The premium numbers. Used by the plan page and by: node tools/premium-model.js
-const BASE={factory:14,box:1.5,duty:.551,freight:1.5,inbound:.4,p1:89,p2:159,fee1:11.75*1.035,fee2:8.13*2*1.035,returns:.05,guarantee:.02,two:.3,ads:.5,adCost:51,orders:60,fixed:80,conv:.012,first:100,setup:800};
+const BASE={factory:14,box:1.5,duty:.551,freight:1.5,inbound:.4,p1:89,p2:159,fee1:11.75*1.035,fee2:8.13*2*1.035,returns:.05,guarantee:.02,two:.3,ads:.5,adCost:51,orders:60,fixed:80,conv:.012,first:300,setup:800};
 function model(o={}){const m={...BASE,...o};m.landed=(m.factory+m.box)*(1+m.duty)+m.freight+m.inbound;
  const left=(p,n,fee)=>p-m.landed*n-fee-(p*.029+.3)-p*(m.returns+m.guarantee);
  m.left1=left(m.p1,1,m.fee1);m.left2=left(m.p2,2,m.fee2);m.avg=m.left1*(1-m.two)+m.left2*m.two;m.sales=m.orders*(m.p1*(1-m.two)+m.p2*m.two);

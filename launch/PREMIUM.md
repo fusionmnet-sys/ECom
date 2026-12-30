@@ -33,8 +33,11 @@ Three in ten buyers take two sets. Ads cost $51 a sale, a published 2026 figure 
 
 At a 1.2% buying rate, 60 orders need about 5,000 visitors.
 
-## Money to start: about $3,650
-100 sets landed $2,594, samples $150, trademark filing about $350, customs broker $300 (guess), three months of Wix and Amazon $240. About 54 single sets sold through free videos earn it back.
+## Money to start: about $8,800
+300 sets landed $7,782, samples $150, trademark filing about $350, customs broker $300 (guess), three months of Wix and Amazon $240. About 131 single sets sold through free videos earn it back. Plan on 300 sets, a common minimum for a custom set. With a supplier that accepts 100, the total is about $3,650.
+
+## After the first shipment
+Two pre-launches at $79 help pay for the next shipments. See `PRELAUNCH.md` and run `node tools/year-plan.js`.
 
 ## What the store promises
 Ripstop nylon, a fabric guard, bound double-stitched seams, metal pulls and a two-year guarantee. These are targets. Keep the draft notice on (`draft: true` in `site-premium/config.js`) until a sample passes the tests in `SUPPLIERS.md` and the supplier confirms the build in writing. The guarantee is a promise you would have to pay for.

@@ -53,7 +53,7 @@ From the "Compare suppliers" sheet. These are estimates before ads.
 6. **Send the stock to Amazon.** Then install Wix's Multi-Channel Fulfillment app, connect the Amazon account and match the SKUs. Wix says to finish setup only after stock has arrived.
 7. **Place a test order to yourself**, then open the store.
 
-Do not take money before stock is in the warehouse.
+Do not take money before stock is in the warehouse. The one exception is the premium version's two pre-launches, under the rules in `PRELAUNCH.md`.
 
 ### Lower-cost test
 A dropship supplier with US stock, such as CJdropshipping or Spocket, avoids buying 100 sets. Profit is usually lower and quality is harder to control. Buy one sample from the exact listing first, and change the delivery promise to match.
