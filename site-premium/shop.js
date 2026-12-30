@@ -31,7 +31,7 @@
     box.addEventListener("change", draw); draw();
     if (bar && window.IntersectionObserver) {
       const seen = new Map(), watch = new IntersectionObserver(es => { es.forEach(e => seen.set(e.target, e.isIntersecting)); bar.classList.toggle("on", ![...seen.values()].some(Boolean)); });
-      watch.observe(document.querySelector(".hero")); watch.observe(document.getElementById("buy"));
+      watch.observe(document.querySelector(".hero")); watch.observe(buy);
     }
   }
   document.querySelectorAll("[data-mail]").forEach(e => {

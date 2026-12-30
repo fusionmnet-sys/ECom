@@ -60,11 +60,11 @@ Tested on December 30 at 375 and 1280 pixels wide, as a shopper who has never he
 4. **$89 is not explained.** Samsonite's six cost $64 on sale. Our own answer says a cheaper set "may be all you need." Fix: show the zipper test beside a cheap set, and sell "find it fast" as `CONTENT.md` advises.
 5. **No ship date,** yet "You pay $79 today." Fix: put the month beside the price before opening.
 6. **No sizes or weight.** "Will the set fit my suitcase?" gets no numbers. Fix: measured sizes and a carry-on photo.
-7. **On a phone, "Choose your set" stops short.** The buy button is still off screen, 1,034 pixels down, and the bottom bar is gone. Fix: land on the prices and keep the bar.
-8. **The visible page never says "compression,"** the word in most rivals' product names. Fix: put it in the first line.
+7. **Fixed. On a phone, "Choose your set" stopped short** of the buy button. It now lands on the prices with the button in view, and the bottom bar stays until the button shows.
+8. **Fixed. The visible page never said "compression,"** the word in most rivals' product names. It is now the first word of the headline.
 9. **The colors contradict.** The small cube is wine red at the top and sky blue lower down. Fix: one color per size, named, once the design is final.
 10. **The guarantee and returns feel vague.** US law wants ["Full" or "Limited Warranty"](https://www.law.cornell.edu/cfr/text/16/700.6) in the title*, and buyers learn late that they pay return postage. Fix: rename it, and say so early.
 
-The team can fix 1, 7, 8 and 9 once the design is final. The rest need a sample, a factory date, a lawyer's check or the owner's details.
+The team can fix 1 and 9 once the design is final. The rest need a sample, a factory date, a lawyer's check or the owner's details.
 
 Not checked: whether tuckset.com and the handles are free, the trademark register, Amazon's 2027 delivery rate for our weight, and how much either shop would hold.
