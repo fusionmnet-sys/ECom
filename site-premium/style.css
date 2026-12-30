@@ -22,7 +22,7 @@ input[type=range]{width:100%;height:44px;accent-color:var(--wine);cursor:pointer
 fieldset{border:0;padding:0;margin:0 0 26px}legend{font-weight:600;margin-bottom:10px;padding:0}
 .offer{display:flex;gap:14px;align-items:center;border:2px solid var(--line);border-radius:8px;padding:20px;margin-bottom:12px;background:#fff;cursor:pointer}
 .offer:has(:checked){border-color:var(--wine);background:var(--pale)}.offer input{width:22px;height:22px;accent-color:var(--wine);flex:none}.offer span{flex:1}.offer strong{display:block;font-size:19px}.offer em{font-style:normal;font-weight:700;font-size:25px}.offer s{font-size:16px;font-weight:400;margin-right:7px}
-#buy .btn{width:100%}.facts{list-style:none;padding:0;margin:22px 0 0}.facts li{padding:11px 0;border-top:1px solid var(--line)}
+#buy .btn{width:100%}.facts{list-style:none;padding:0;margin:22px 0 0}.facts li{padding:11px 0;border-top:1px solid var(--line)}.specs{max-width:760px;margin-top:44px}.specs li{display:grid;grid-template-columns:170px 1fr;gap:16px}.specs b{font-weight:600}@media(max-width:800px){.specs li{grid-template-columns:minmax(0,1fr);gap:2px}}.offer .save{display:block;font-size:15px;font-weight:600;color:var(--wine)}
 details{border-bottom:1px solid var(--line);padding:21px 0;max-width:840px}summary{font-weight:600;font-size:19px;cursor:pointer}
 footer{background:var(--wine);color:#fbe3e7;font-size:15px;padding:36px max(20px,calc((100vw - 1180px)/2))}
 .bar{display:none}.legal{max-width:800px;margin:auto;padding:48px 20px}.legal h2{margin-top:46px;font-size:30px}.legal h3{margin-top:30px}

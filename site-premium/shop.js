@@ -7,7 +7,7 @@
       const l = document.createElement("label"), r = document.createElement("input"), t = document.createElement("span"), n = document.createElement("strong"), p = document.createElement("em");
       l.className = "offer"; r.type = "radio"; r.name = "offer"; r.value = o.id; r.id = "offer-" + o.id; r.checked = i === 0;
       n.textContent = o.name; t.append(n, o.detail);
-      if (o.was) { const s = document.createElement("s"); s.textContent = "$" + o.was; s.setAttribute("aria-label", `two single sets cost $${o.was}`); p.append(s); }
+      if (o.was) { const s = document.createElement("span"); s.className = "save"; s.textContent = `Save $${o.was - o.price} compared with two single sets`; t.append(s); }
       p.append("$" + o.price); l.append(r, t, p); box.append(l);
     });
     const draw = () => {
