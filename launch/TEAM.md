@@ -15,6 +15,11 @@ December 30, 2026 to February 28, 2027. The manager runs once a day in the eveni
 - Which factory, and any money spent or order placed.
 - Sending emails (they wait as drafts), posting, opening accounts, deals with creators.
 
+## Where things are
+- **Design studio** (private page): the owner saves color looks and marks one as the pick. The daily run reads it.
+- **Tuckset HQ** (private page): what needs the owner, team status, makers, creators, videos, ideas to vote on, notes from the owner, and private copies of the drawing and spec sources.
+- **This repository**: plans, guides, both draft stores, video tools.
+
 ## Rules
 - This repository is public. No personal details, supplier letters, quotes or price limits in it. Those go on the private HQ page.
 - No invented reviews, sales, followers, specs or test results. Sizes and materials are targets until a sample is measured.
@@ -43,4 +48,5 @@ December 30, 2026 to February 28, 2027. The manager runs once a day in the eveni
 5. Update the premium store and the animated videos.
 
 ## Log
-- Dec 30: program started. Teams briefed. Starting-point spec, quote sheet and label art ready, held until the owner's design arrives.
+- Dec 29, evening: program set up. Three teams briefed and working. Starting-point spec, quote sheet and label art ready, held until the owner's design arrives.
+- Dec 29, evening: design studio, blank drawing sheet and HQ page ready. Six supplier replies saved as drafts. Idea list started in `IDEAS.md`.
